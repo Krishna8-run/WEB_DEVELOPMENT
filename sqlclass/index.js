@@ -1,3 +1,4 @@
+//using node.js
 const mysql =require("mysql2");
 
 const connection = mysql.createConnection({
@@ -21,6 +22,7 @@ catch(err){
 }
 connection.end();
 
+//for practice
 const {faker} =require('@faker-js/faker');
 
 let  getRandomUser = () => {
@@ -31,4 +33,4 @@ let  getRandomUser = () => {
     password: faker.internet.password(),
   };
 };
-// console.log(getRandomUser());
+ console.log(getRandomUser());
