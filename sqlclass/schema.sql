@@ -1,20 +1,6 @@
--- Select the database
--- USE college;
-
--- -- Create a table
--- CREATE TABLE student (
---     id INT PRIMARY KEY AUTO_INCREMENT,
---     name VARCHAR(50),
---     city VARCHAR(50),
---     marks INT
--- );
-
--- -- Insert records
--- INSERT INTO student (name, city, marks)
--- VALUES
--- ('Ajay', 'Pokhara', 85),
--- ('Ram', 'Kathmandu', 75),
--- ('Sita', 'Butwal', 90);
-
--- Display records
-SELECT * FROM Teacher;
+create table user(
+    id varchar(50) primary key,
+    username varchar(50) unique,
+    email varchar(50) unique not null,
+    password varchar(50) not null
+);
