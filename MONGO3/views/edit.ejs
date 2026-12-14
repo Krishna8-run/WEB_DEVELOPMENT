@@ -7,11 +7,12 @@
 </head>
 <body>
     <h3>Edit your chat: <%=chat._id %> </h3>
-    <p>This chat was sentfrom <b><%=chat.from %></b> to <b><%= chat.to%></b> </p>
+    <p>This chat was sent from <b><%=chat.from %></b> to <b><%= chat.to%></b> </p>
 
-    <form>
+    <form method="POST" action="/chats/<%=chat._id%>?_method=PUT">
          <textarea name="message" rows="5" cols="10"><%= chat.message %></textarea>
          <button>Edit</button>
     </form>
+    
 </body>
 </html>
