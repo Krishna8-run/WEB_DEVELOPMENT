@@ -7,11 +7,16 @@ const listingSchema=new Schema({
         required:true,
     },
     description:String,
-    image:{
-        type:String,
-        default:"MAJORPROJECT/eye.jpg",
-        set:(v)=> v === ""?"MAJORPROJECT/eye.jpg":v, //ternary operator
+  image: {
+    filename: {
+        type: String,
+        default: "listingimage"
     },
+    url: {
+        type: String,
+        default: "MAJORPROJECT/eye.jpg"
+    }
+},
     price:Number,
     location:String,
     country:String,
